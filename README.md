@@ -1,4 +1,7 @@
 # Discrete Fuzz Pedal (Two-Stage BJT Design)
+<img width="785" height="918" alt="image" src="https://github.com/user-attachments/assets/669a3326-a146-47b7-b9ba-a963ad3e6ce9" /> <img width="790" height="914" alt="image" src="https://github.com/user-attachments/assets/093722cb-8ebe-4d39-9236-619ac7f3c0bc" />
+<img width="1293" height="837" alt="image" src="https://github.com/user-attachments/assets/829975cc-fa3e-4894-a98c-4721d6c22958" />
+
 
 ## Overview
 This project implements a discrete transistor-based fuzz pedal using a two-stage amplification topology. The design is inspired by classic analog fuzz circuits and focuses on signal clipping, harmonic generation, and dynamic response using simple BJT stages.
