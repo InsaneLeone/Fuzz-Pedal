@@ -78,15 +78,12 @@ The circuit operates from a 9V supply and uses NPN transistors (2SC1815) to ampl
 
 ---
 
-### Power Supply and Clipping Network
+### Power Supply and Indication
 - **R6, R7 (330Ω)**  
   Current-limiting resistors for the clipping diodes.
 
 - **D1, D2**  
-  Clipping diodes to ground.  
-  - Introduce nonlinear distortion  
-  - Create the characteristic fuzz waveform  
-
+  Function as LEDs for Power Status
 ---
 
 ## Biasing
